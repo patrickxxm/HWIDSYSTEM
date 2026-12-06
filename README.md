@@ -9,7 +9,7 @@
 None
 
 
-#### Author: Reven8e.sh (Reven8e.sh#9290) | https://www.bogan.cool
+#### Author: patrickxxm |
 
 #### Educational Purposes Only!
 
